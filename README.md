@@ -31,8 +31,6 @@ Le jeu a des règles simples :
 
 Au cours du jeu, les joueurs vont devoir interagir avec leur cellulaire et en personne. Le cellulaire sert à entrer des réponses qui seront affichées en temps réel sur l'écran central.
 
-
-
 ## Le parcours de l'interacteur
 
 ### Prérequis :
@@ -66,3 +64,7 @@ Si l'imposteur est éliminé, le jeu prend fin automatiquement et les joueurs "c
 Si l'imposteur arrive à rester en vie jusqu'à ce qu'il reste uniquement 2 joueurs, l'imposteur remporte la partie. S'il le veut, l'interacteur imposteur peut se prendre en photo. Le nom d'utilisateur et la photo prise par celui-ci sont gardées dans un "panthéon" des anciens imposteurs gagnants.
 
 L'interaction avec l'installation prend fin.
+
+## Comment le projet s'adapte pour un ou plusieurs utilisateurs?
+
+## Pourquoi ce projet est original?
