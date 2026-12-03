@@ -1,6 +1,7 @@
 # Programmation
 
 Méthodes utilisées : VScode / Firebase, 
+________________________________________________________
 
 **Architecture du code :**
 
