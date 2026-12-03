@@ -54,7 +54,7 @@ Deux mécanismes Firestore portent toute l'application :
 | `onSnapshot` | Écoute en temps réel du document du salon : à chaque modification, tous les clients re-render automatiquement |
 | `runTransaction` | Modifications atomiques : si deux joueurs écrivent en même temps, Firestore rejoue l'opération avec les données à jour |
 
-L'application est **sans serveur** : toute la logique s'exécute côté client et
+L'application est dites **"sans serveur"** : toute la logique s'exécute côté client et
 communique directement avec Firestore. Chaque session est **un unique document** :
 
 ```
