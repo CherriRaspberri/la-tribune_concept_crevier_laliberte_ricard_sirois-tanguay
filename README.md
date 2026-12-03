@@ -2,8 +2,9 @@
 
 Ce site présente la faisabilité d'un *concept d'expérience multimédia* présenté dans le cours *582-501MO Conception d'une expérience multimédia* au collège Montmorency enseigné par Thomas O Fredericks.
 
-- [Lien vers le site web](https://jocrevier.github.io/JeuDeLimposteur/)
+- [Lien vers le site web du projet](https://cherriraspberri.github.io/la-tribune_concept_crevier_laliberte_ricard_sirois-tanguay/)
 - [Lien vers le GitHub du projet](https://github.com/CherriRaspberri/modele_concept_26-27)
+- [Lien vers le site web du jeu](https://jocrevier.github.io/JeuDeLimposteur/)
 
 ## Équipe
 
