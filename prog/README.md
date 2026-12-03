@@ -12,7 +12,7 @@ ________________________________________________________
 | `firebase.js` | Initialise Firebase (Auth + Firestore) | consommé par `main.js` |
 | `firebase-config.js` | Contient tes clés de configuration Firebase (non versionné, créé à la main) | lu par `firebase.js` via `window.firebaseConfig` |
 | `game.js` | Logique pure du jeu : constantes, thèmes, règles, fonctions de calcul | importé par `main.js`, `ui.js`, `board.js` |
-| `state.js` | État local du client, références DOM, helpers UI (`showScreen`, `showError`…) | importé par `main.js`, `ui.js`, `timers.js` |
+| `state.js` | État local du client, références DOM, helpers UI | importé par `main.js`, `ui.js`, `timers.js` |
 | `main.js` | Chef d'orchestre : listeners Firestore, gestionnaires d'événements, transactions | importe `firebase.js`, `game.js`, `state.js`, `ui.js`, `timers.js` |
 | `ui.js` | Rendu visuel des écrans selon l'état (lobby, jeu, vote…) | importe `state.js` et `game.js` |
 | `table.html` / `board.js` | Fenêtre séparée ouverte par l'ode | lit le code via `sessionStorage`, écoute le salon via `onSnapshot` |
