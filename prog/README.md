@@ -18,7 +18,9 @@ ________________________________________________________
 | `table.html` / `board.js` | Fenêtre séparée ouverte par l'ode | lit le code via `sessionStorage`, écoute le salon via `onSnapshot` |
 | `timers.js` | Timers visuels du jeu (tour 20 s, vote 60 s) | importé par `main.js`, utilisé avec `state.js` |
 
-- **index** : Gère la structure de l'interface du jeu.
+### **Fonctionnement** 
+
+
 
 <iframe width="560" height="315"
   src="https://www.youtube.com/embed/ABWCq8j8qys?si=prydXi1QfvX2tqLw"
