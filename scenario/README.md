@@ -242,7 +242,7 @@ Le scénarimage doit inclure des annotations ou des visuels montrant les répons
 
 ## Scène #11 : Imposteur trouvé
 
-![Le cellulaire de l'imposteur : on voit tu es trouvé](./assets/2_1.png)
+![Le cellulaire de l'imposteur : tu es trouvé](./assets/2_1.png)
 
 **Ce que l’interacteur voit :**
 - L'imposteur voit le message "Tu as été trouvé" sur son cellulaire.
