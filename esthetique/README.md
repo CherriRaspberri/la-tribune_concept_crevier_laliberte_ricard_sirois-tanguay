@@ -15,6 +15,6 @@
 
 ![](creation_salon.png)
 
-![](demonstrative.png)
+![](Grand_ecran.png)
 
 ![](personnages.png)
