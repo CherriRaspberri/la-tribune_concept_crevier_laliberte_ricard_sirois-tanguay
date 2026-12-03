@@ -2,7 +2,7 @@
 Cette section présente l'esthétique global, les sons et musiques utilisées.
 
 ## Inspiration
-Le but est d'avoir une expérience amusante, inspiré du jeu Jackbox Party. L'esthétique doit attirer et donner envie de tester l'oeuvre, avec des couleurs dynamiques et colorées.
+Le but est d'avoir une expérience amusante, inspiré du jeu Jackbox Party. L'esthétique doit attirer et donner envie de tester l'oeuvre, avec des couleurs dynamiques et colorées. l'interface est simple, moderne et minimaliste.
 ![](moodboard.png)
 
 ## Création du salon
