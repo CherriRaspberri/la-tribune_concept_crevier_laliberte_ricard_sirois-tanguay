@@ -19,8 +19,9 @@ une page qui sert de salon d'attente, avec l'affichage des joueurs, leur couleur
 ![](attente.png)
 
 ## Partie
-Durant la partie, on peut voir le mot utilisé, la manche, la phase, combien de personnes ont joués, avec des couleurs représentatives du jeu tout en gardant la lisibilité et la facilité d'utiliser l'oeuvre.
+Durant la partie, on peut voir le mot utilisé, la manche, la phase, combien de personnes ont joués, avec des couleurs représentatives du jeu tout en gardant la lisibilité et la facilité d'utiliser l'oeuvre. La musique de fond change pour être plus en raccord avec le temps de jeu.
 ![](ecran_de_jeu.png)
+[Musique De partie](game_music.mp3)
 
 ## Enquêteur éliminé
 Un écran indiquant qu'un enquêteur est éliminé, avec un son l'accompagnant pour montrer que les joueurs se sont trompés.
