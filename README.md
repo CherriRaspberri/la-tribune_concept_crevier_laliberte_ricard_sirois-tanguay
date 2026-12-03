@@ -67,4 +67,10 @@ L'interaction avec l'installation prend fin.
 
 ## Comment le projet s'adapte pour un ou plusieurs utilisateurs?
 
+Le projet s'adapte en ayant un lobby qui peut compter de 4 à 12 joueurs. Vu que le projet n'accepte qu'un minimum de 4 joueurs, les utilisateurs vont attendre dans le lobby jusqu'à temps qu'il y ait assez de joueurs pour commencer. Dépendemment du nombre de joueurs, le nombre de rondes jouées s'adapte en fonction de cette quantité d'utilisateurs. Les jeux de lumières s'adaptent aussi en fonction de la position de chaque joueur.
+
 ## Pourquoi ce projet est original?
+
+Ce projet reprend les bases d'un jeu de société simple, mais entoure ces règles d'une esthétique ressemblant à un plateau de jeu télévisé. Cet esthétique permet d'immerser les utilisateurs et amplifier leur émotions avec des couleurs vives, des jeux de lumières, et une expérience en réalité augmentée. 
+
+De plus, l'utilisation de composantes électroniques permettent d'amplifier le jeu, de manière que les jeux de sociétés ne peuvent pas. Par exemple, à partir de la deuxième ronde du jeu, un évenement aléatoire vient changer la partie. Cet évenement peut venir changer le cours d'une ronde, donner un pouvoir secret à l'imposteur, ou changer l'imposteur. Ces actions, ne pouvant pas être réalisées dans un jeu de société de base, créent une originalité qui ne peut pas être retrouvée ailleurs.
