@@ -2,7 +2,7 @@
 
 Méthodes utilisées : VScode / Firebase, 
 
-Architecture du code : 
+**Architecture du code :**
 
 | Fichier | Rôle | Interagit avec |
 |---|---|---|
