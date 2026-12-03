@@ -22,14 +22,31 @@ une page qui sert de salon d'attente, avec l'affichage des joueurs, leur couleur
 Durant la partie, on peut voir le mot utilisé, la manche, la phase, combien de personnes ont joués, avec des couleurs représentatives du jeu tout en gardant la lisibilité et la facilité d'utiliser l'oeuvre.
 ![](ecran_de_jeu.png)
 
+## Enquêteur éliminé
+Un écran indiquant qu'un enquêteur est éliminé, avec un son l'accompagnant pour montrer que les joueurs se sont trompés.
+![](pas_imposteur.png)
+[Son d'enquêteur éliminé](wrong.mp3)
+
+## Imposteur éliminé
+Un écran indiquant que l'imposteur est éliminé, avec un son l'accompagnant pour montrer que les joueurs ont réussis.
+![](pas_imposteur.png)
+[Son de victoire des enquêteurs](win.mp3)
+
+## Imposteur a gagné
+Un écran indiquant que l'imposteur a gagné, avec un son l'accompagnant pour montrer que l'imposteur a réussi à berner les enquêteurs.
+![](imposteur_gagne.png)
+[Son de victoire de l'imposteur](lose.mp3)
+
+
 ## Écran principal
-Pour l'écran principal,  Une interface éclatante permet de capter l'attention de l'interlocuteur facilement. Toute l'information nécéssaire à la partie s'y retrouve, notamment le noms des joueurs, qui est en vie, les mots choisis parles joueurs, le thème, les mots possibles du thème, le nombre de joueur et le code de la session.
+Pour l'écran principal,  Une interface éclatante permet de capter l'attention de l'interlocuteur facilement. Toute l'information nécéssaire à la partie s'y retrouve, notamment le noms des joueurs, qui est en vie, les mots choisis parles joueurs, le thème, les mots possibles du thème, le nombre de joueur et le code de la session. Une musique de fond accomagne le joueur tout au long de la partie.
 ![](Grand_ecran.png)
+[Musique de fond](musique_de_fond.mp3)
 
 
 
 
-[Son demonstrative.mp3](demonstrative.mp3)
+
 
 
 
