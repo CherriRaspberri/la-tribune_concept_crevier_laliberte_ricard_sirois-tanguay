@@ -55,7 +55,7 @@ Deux mécanismes Firestore portent toute l'application :
 | `runTransaction` | Modifications atomiques : si deux joueurs écrivent en même temps, Firestore rejoue l'opération avec les données à jour |
 
 L'application est dites **"sans serveur"** : toute la logique s'exécute côté client et
-communique directement avec Firestore. Chaque session est **un unique document** :
+communique directement avec Firestore. Chaque session est **un unique document**. (Aucun PHP, Python ou Node.js) :
 
 ```
 salons/{12345} = {
