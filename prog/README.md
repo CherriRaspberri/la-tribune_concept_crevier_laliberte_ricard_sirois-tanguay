@@ -9,7 +9,7 @@ ________________________________________________________
 |---|---|---|
 | `index.html` | Structure de l'interface, définit les 4 écrans du jeu | charge `style.css`, `firebase-config.js`, `main.js` |
 | `style.css` | Mise en forme visuelle (écrans, boutons, grilles) | appliqué à `index.html` et `board.html` |
-| `firebase.js` | Initialise Firebase (Auth + Firestore), fournit `getSalonRef()`, `initAnonymousSession()` | consommé par `main.js` |
+| `firebase.js` | Initialise Firebase (Auth + Firestore) | consommé par `main.js` |
 | `firebase-config.js` | Contient tes clés de configuration Firebase (non versionné, créé à la main) | lu par `firebase.js` via `window.firebaseConfig` |
 | `game.js` | Logique pure du jeu : constantes, thèmes, règles, fonctions de calcul | importé par `main.js`, `ui.js`, `board.js` |
 | `state.js` | État local du client, références DOM, helpers UI (`showScreen`, `showError`…) | importé par `main.js`, `ui.js`, `timers.js` |
