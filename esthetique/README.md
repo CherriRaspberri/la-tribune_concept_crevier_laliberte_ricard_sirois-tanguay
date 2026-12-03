@@ -1,22 +1,21 @@
 # Esthétique
+Cette section présente l'esthétique global, les sons et musiques utilisées.
 
+## Inspiration
+Le but est d'avoir une expérience amusante, inspiré du jeu Jackbox Party. L'esthétique doit attirer et donner envie de tester l'oeuvre, avec des couleurs dynamiques et colorées.
+![](moodboard.png)
 
-...
-
-<iframe width="560" height="315"
-  src="https://www.youtube.com/embed/ABWCq8j8qys?si=prydXi1QfvX2tqLw"
-  title="YouTube video"
-  frameborder="0"
-  allowfullscreen>
-</iframe>
+## Création du salon
+Pour créer le salon, les boutons doivent être facilement cliquable et comprenable, pour tenir sur un téléphone facilement. Les couleurs sont contrastés pour que le texte et les boutons soit visibles facilement.
+![](creation_salon.png)
 
 
 [Son demonstrative.mp3](demonstrative.mp3)
 
-![](creation_salon.png)
+
 
 ![](Grand_ecran.png)
 
 ![](personnages.png)
 
-![](moodboard.png)
+
