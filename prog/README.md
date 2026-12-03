@@ -54,8 +54,7 @@ Deux mécanismes Firestore portent toute l'application :
 | `onSnapshot` | Écoute en temps réel du document du salon : à chaque modification, tous les clients re-render automatiquement |
 | `runTransaction` | Modifications atomiques : si deux joueurs écrivent en même temps, Firestore rejoue l'opération avec les données à jour |
 
-L'application est **sans serveur** : toute la logique s'exécute côté client et
-communique directement avec Firestore. Chaque session est **un unique document** :
+Aucun code applicatif n'est déployé côté serveur. L'application repose entièrement sur du code client (JavaScript exécuté dans le navigateur) qui communique directement avec deux services de Firebase : Authentication (identités) et Firestore (base de données temps réel). Le seul contrôle exécuté côté serveur hors de notre développement est celui des security rules Firestore, qui encadrent les accès à la base. (Aucun PHP, Python ou Node.js) :
 
 ```
 salons/{12345} = {
